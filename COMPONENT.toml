@@ -1,0 +1,9 @@
+[component]
+name = "mkinitcpio-conf"
+version = "0.1.0"
+description = "SigmaOS mkinitcpio-conf component - mkinitcpio configuration management"
+license = "GPL-3.0-or-later"
+category = "System"
+keywords = ["mkinitcpio", "initramfs", "hooks", "presets", "arch", "configuration"]
+homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf.git"
