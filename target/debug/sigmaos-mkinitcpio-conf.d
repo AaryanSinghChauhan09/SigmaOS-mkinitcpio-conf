@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-mkinitcpio-conf/target/debug/sigmaos-mkinitcpio-conf: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-mkinitcpio-conf/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-mkinitcpio-conf/src/main.rs
