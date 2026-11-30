@@ -21,3 +21,28 @@ cargo fmt --check
 - Docs live in the GitHub Wiki; keep `docs/` minimal staging content.
 - Follow SOLID, DRY, KISS, YAGNI; fail-fast errors; secure defaults.
 - Component manifest: `COMPONENT.tomL`. Interconnect: `tools-sigmaos.sh`.
+
+## Current Working & Connection Status
+
+**Status**: Stable and operational
+**Purpose**: mkinitcpio configuration management for initramfs generation
+**Interconnects with**:
+- SigmaOS-sigma-kernel (kernel module selection)
+- SigmaOS-sigma-bootloader (bootloader integration)
+- SigmaOS-arch-chroot (chroot initramfs setup)
+- SigmaOS-pacstrap (system installation initramfs)
+
+## AI Agent Rules for Future Development
+
+1. **Architecture**: Maintain hook system with stage-based execution (early/preinstall/install/postinstall/cleanup)
+2. **Testing**: Add integration tests with actual initramfs generation
+3. **Performance**: Optimize for complex hook configurations (50+ hooks)
+4. **Security**: Validate hook paths to prevent arbitrary code execution
+5. **Interconnectivity**: Integrate with SigmaOS-sigma-kernel for module auto-detection
+
+## Inspiration from Open Source Components
+
+Architecture inspired by:
+- Arch Linux mkinitcpio (initramfs generation)
+- Debian initramfs-tools (hook system)
+- Dracut (modular initramfs framework)
