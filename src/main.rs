@@ -11,7 +11,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         return Ok(());
     }
 
-    let mut cfg = sigmaos_mkinitcpio_conf::MkinitcpioConfig::new();
+    // Load persisted config so mutations build on prior state; each CLI
+    // invocation is a new process.
+    let state_path = sigmaos_mkinitcpio_conf::MkinitcpioConfig::state_path();
+    let mut cfg = if state_path.exists() {
+        sigmaos_mkinitcpio_conf::MkinitcpioConfig::load_from(&state_path)?
+    } else {
+        sigmaos_mkinitcpio_conf::MkinitcpioConfig::new()
+    };
 
     match args[0].as_str() {
         "hook-add" => {
@@ -20,6 +27,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
             let hook = sigmaos_mkinitcpio_conf::Hook::new(&args[1], &args[2])?;
             cfg.add_hook(hook)?;
+            cfg.save_to(&state_path)?;
             println!("hook '{}' added at stage '{}'", args[1], args[2]);
         }
         "hook-remove" => {
@@ -27,6 +35,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 return Err("usage: sigmaos-mkinitcpio-conf hook-remove <name>".into());
             }
             cfg.remove_hook(&args[1])?;
+            cfg.save_to(&state_path)?;
             println!("hook '{}' removed", args[1]);
         }
         "preset-add" => {
@@ -38,6 +47,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 preset = preset.add_hook(hook);
             }
             cfg.add_preset(preset)?;
+            cfg.save_to(&state_path)?;
             println!("preset '{}' added", args[1]);
         }
         "preset-render" => {
@@ -58,16 +68,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
         }
         "save" => {
-            let path = sigmaos_mkinitcpio_conf::MkinitcpioConfig::state_path();
-            cfg.save_to(&path)?;
-            println!("config saved to {}", path.display());
+            cfg.save_to(&state_path)?;
+            println!("config saved to {}", state_path.display());
         }
         "load" => {
-            let path = sigmaos_mkinitcpio_conf::MkinitcpioConfig::state_path();
-            cfg = sigmaos_mkinitcpio_conf::MkinitcpioConfig::load_from(&path)?;
+            cfg = sigmaos_mkinitcpio_conf::MkinitcpioConfig::load_from(&state_path)?;
             println!(
                 "config loaded from {} ({} hooks, {} presets)",
-                path.display(),
+                state_path.display(),
                 cfg.hooks.len(),
                 cfg.presets.len()
             );
