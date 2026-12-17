@@ -46,3 +46,7 @@ Architecture inspired by:
 - Arch Linux mkinitcpio (initramfs generation)
 - Debian initramfs-tools (hook system)
 - Dracut (modular initramfs framework)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mkinitcpio-conf-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
