@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mkinitcpio-conf-maintenance
-description: Maintain SigmaOS-mkinitcpio-conf (system): SigmaOS mkinitcpio-conf component - mkinitcpio configuration management
+description: "Maintain SigmaOS-mkinitcpio-conf (system): SigmaOS mkinitcpio-conf component - mkinitcpio configuration management"
 ---
 
 # SigmaOS-mkinitcpio-conf Maintenance & Parity Skill
