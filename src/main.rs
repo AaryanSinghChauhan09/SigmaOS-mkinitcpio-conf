@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 use std::env;
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
