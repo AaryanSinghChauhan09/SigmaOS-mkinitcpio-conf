@@ -1,6 +1,6 @@
 # SigmaOS-mkinitcpio-conf
 
-SigmaOS mkinitcpio-conf component - mkinitcpio configuration management
+SigmaOS mkinitcpio-conf - mkinitcpio configuration management.
 
 ## Overview
 
