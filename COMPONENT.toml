@@ -7,3 +7,6 @@ category = "System"
 keywords = ["mkinitcpio", "initramfs", "hooks", "presets", "arch", "configuration"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf.git"
+
+[maturity]
+status = "implemented"
