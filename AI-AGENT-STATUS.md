@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mkinitcpio-conf
 - **Description:** SigmaOS mkinitcpio-conf - mkinitcpio configuration management
-- **Implementation:** Rust crate — 2 source file(s), ~468 LOC
+- **Implementation:** Rust — 3 source file(s), ~485 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
