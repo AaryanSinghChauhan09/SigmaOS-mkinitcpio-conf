@@ -6,7 +6,7 @@ SigmaOS mkinitcpio-conf component - mkinitcpio configuration management
 
 SigmaOS-mkinitcpio-conf is a SigmaOS component. **Category:** System
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-mkinitcpio-conf`
 
 **Depends on:** (none)
 

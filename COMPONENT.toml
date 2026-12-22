@@ -8,5 +8,9 @@ keywords = ["mkinitcpio", "initramfs", "hooks", "presets", "arch", "configuratio
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf.git"
 
+[contract]
+provides = ["sigmaos-mkinitcpio-conf"]
+depends_on = []
+
 [maturity]
 status = "implemented"
