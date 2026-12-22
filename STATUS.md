@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS mkinitcpio-conf component - mkinitcpio configuration management
+- **Description:** SigmaOS mkinitcpio-conf - mkinitcpio configuration management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `mkinitcpio-conf` · Version `0.1.0` · Kind `-mkinitcpio-conf` · Category `System`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
