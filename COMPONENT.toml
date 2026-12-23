@@ -1,5 +1,5 @@
 [component]
-name = "mkinitcpio-conf"
+name = "SigmaOS-mkinitcpio-conf"
 version = "0.1.0"
 description = "SigmaOS mkinitcpio-conf - mkinitcpio configuration management"
 license = "GPL-3.0-or-later"
