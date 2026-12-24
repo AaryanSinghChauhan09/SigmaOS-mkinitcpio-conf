@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-mkinitcpio-conf
-- **Description:** SigmaOS mkinitcpio-conf - mkinitcpio configuration management
+- **Description:** Mkinitcpio-conf - mkinitcpio configuration management
 - **Implementation:** Rust — 3 source file(s), ~485 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 
